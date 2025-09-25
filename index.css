@@ -1,0 +1,83 @@
+body {
+    background-image: url("https://images.unsplash.com/photo-1566345984367-fa2ba5cedc17?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    font-family: 'Alan Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: grid;
+    place-content: center;
+}
+
+.wrapper {
+    max-width: 400px;
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0, 0, 15px, rgba(0,0,0,0.2);
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.button-group {
+    display: flex;
+    gap: 8px;
+}
+
+button {
+    display: inline-block;
+    border: none;
+    padding: 20px;
+    color: white;
+    font-family: inherit;
+    font-weight: bold;
+    width: 100%;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    letter-spacing: 1px;
+    background: #28190E;
+}
+
+.reset-btn {
+    display: inline-block;
+    width: auto;
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    margin-bottom: 0;
+}
+
+/* .reset-btn--is-visible {
+    display: inline-block;
+} */
+
+#increment-btn {
+    background: #F21B3F;
+}
+
+#increment-btn:hover {
+    background: #DA0226;
+}
+
+#save-btn {
+    background: #048A81;
+}
+
+#save-btn:hover {
+    background: #02655F;
+}
+
+
+
